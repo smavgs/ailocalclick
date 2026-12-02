@@ -2,7 +2,7 @@
   "source": {
     "name": "Ollama official model library",
     "url": "https://ollama.com/library?sort=newest",
-    "generatedAt": "2026-12-01T01:53:08.295433Z",
+    "generatedAt": "2026-12-02T02:11:07.653919Z",
     "modelCount": 272,
     "scope": "Base models listed in Ollama's official library; community search namespaces are not enumerated."
   },
@@ -17,11 +17,11 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "220.1K",
-      "pullCount": 220100,
+      "pulls": "245.1K",
+      "pullCount": 245100,
       "tagCount": 4,
       "updatedAt": "2026-11-28T00:05:00Z",
-      "updatedLabel": "3 days ago",
+      "updatedLabel": "4 days ago",
       "officialUrl": "https://ollama.com/library/inkling-2-mini",
       "runCommand": "ollama run inkling-2-mini"
     },
@@ -36,8 +36,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "577",
-      "pullCount": 577,
+      "pulls": "162",
+      "pullCount": 162,
       "tagCount": 1,
       "updatedAt": "2026-11-19T23:00:00Z",
       "updatedLabel": "1 week ago",
@@ -55,8 +55,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "13.1K",
-      "pullCount": 13100,
+      "pulls": "13.8K",
+      "pullCount": 13800,
       "tagCount": 1,
       "updatedAt": "2026-11-12T17:00:00Z",
       "updatedLabel": "2 weeks ago",
@@ -73,8 +73,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "279.6K",
-      "pullCount": 279600,
+      "pulls": "293.3K",
+      "pullCount": 293300,
       "tagCount": 6,
       "updatedAt": "2026-11-09T23:57:00Z",
       "updatedLabel": "3 weeks ago",
@@ -92,8 +92,8 @@
       "sizes": [
         "65b"
       ],
-      "pulls": "188.6K",
-      "pullCount": 188600,
+      "pulls": "198.4K",
+      "pullCount": 198400,
       "tagCount": 7,
       "updatedAt": "2026-11-09T23:18:00Z",
       "updatedLabel": "3 weeks ago",
@@ -132,8 +132,8 @@
         "9b",
         "35b"
       ],
-      "pulls": "92.7K",
-      "pullCount": 92700,
+      "pulls": "95K",
+      "pullCount": 95000,
       "tagCount": 11,
       "updatedAt": "2026-11-04T23:26:00Z",
       "updatedLabel": "3 weeks ago",
@@ -151,8 +151,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "36.6K",
-      "pullCount": 36600,
+      "pulls": "37.7K",
+      "pullCount": 37700,
       "tagCount": 1,
       "updatedAt": "2026-11-04T16:00:00Z",
       "updatedLabel": "3 weeks ago",
@@ -170,11 +170,11 @@
         "decision",
         "4b"
       ],
-      "pulls": "68.2K",
-      "pullCount": 68200,
+      "pulls": "69.4K",
+      "pullCount": 69400,
       "tagCount": 5,
       "updatedAt": "2026-11-03T20:39:00Z",
-      "updatedLabel": "3 weeks ago",
+      "updatedLabel": "4 weeks ago",
       "officialUrl": "https://ollama.com/library/pplx-decider-flash",
       "runCommand": "ollama run pplx-decider-flash"
     },
@@ -190,11 +190,11 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "176.9K",
-      "pullCount": 176900,
+      "pulls": "182.3K",
+      "pullCount": 182300,
       "tagCount": 8,
       "updatedAt": "2026-11-03T16:14:00Z",
-      "updatedLabel": "3 weeks ago",
+      "updatedLabel": "4 weeks ago",
       "officialUrl": "https://ollama.com/library/mimo-v2.6",
       "runCommand": "ollama run mimo-v2.6"
     },
@@ -212,8 +212,8 @@
         "9b",
         "27b"
       ],
-      "pulls": "150.4K",
-      "pullCount": 150400,
+      "pulls": "153.2K",
+      "pullCount": 153200,
       "tagCount": 16,
       "updatedAt": "2026-10-30T02:09:00Z",
       "updatedLabel": "1 month ago",
@@ -233,8 +233,8 @@
         "27b",
         "35b"
       ],
-      "pulls": "7.9M",
-      "pullCount": 7900000,
+      "pulls": "8M",
+      "pullCount": 8000000,
       "tagCount": 35,
       "updatedAt": "2026-10-30T01:31:00Z",
       "updatedLabel": "1 month ago",
@@ -253,8 +253,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "98.1K",
-      "pullCount": 98100,
+      "pulls": "99.6K",
+      "pullCount": 99600,
       "tagCount": 8,
       "updatedAt": "2026-10-29T01:59:00Z",
       "updatedLabel": "1 month ago",
@@ -273,8 +273,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "66.1K",
-      "pullCount": 66100,
+      "pulls": "67.2K",
+      "pullCount": 67200,
       "tagCount": 8,
       "updatedAt": "2026-10-29T01:55:00Z",
       "updatedLabel": "1 month ago",
@@ -293,8 +293,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "79.3K",
-      "pullCount": 79300,
+      "pulls": "80.5K",
+      "pullCount": 80500,
       "tagCount": 9,
       "updatedAt": "2026-10-29T01:50:00Z",
       "updatedLabel": "1 month ago",
@@ -312,8 +312,8 @@
       "sizes": [
         "1.7b"
       ],
-      "pulls": "136.4K",
-      "pullCount": 136400,
+      "pulls": "138.8K",
+      "pullCount": 138800,
       "tagCount": 9,
       "updatedAt": "2026-10-29T01:43:00Z",
       "updatedLabel": "1 month ago",
@@ -333,8 +333,8 @@
         "600m",
         "2b"
       ],
-      "pulls": "86.3K",
-      "pullCount": 86300,
+      "pulls": "87.9K",
+      "pullCount": 87900,
       "tagCount": 8,
       "updatedAt": "2026-10-27T16:56:00Z",
       "updatedLabel": "1 month ago",
@@ -353,8 +353,8 @@
         "2b",
         "3b"
       ],
-      "pulls": "100.8K",
-      "pullCount": 100800,
+      "pulls": "102.5K",
+      "pullCount": 102500,
       "tagCount": 7,
       "updatedAt": "2026-10-27T16:56:00Z",
       "updatedLabel": "1 month ago",
@@ -367,8 +367,8 @@
       "description": "Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "182.6K",
-      "pullCount": 182600,
+      "pulls": "184K",
+      "pullCount": 184000,
       "tagCount": 14,
       "updatedAt": "2026-10-24T17:45:00Z",
       "updatedLabel": "1 month ago",
@@ -388,8 +388,8 @@
       "sizes": [
         "e4b"
       ],
-      "pulls": "101.7K",
-      "pullCount": 101700,
+      "pulls": "103.6K",
+      "pullCount": 103600,
       "tagCount": 10,
       "updatedAt": "2026-10-23T21:18:00Z",
       "updatedLabel": "1 month ago",
@@ -407,8 +407,8 @@
       "sizes": [
         "40b"
       ],
-      "pulls": "128.9K",
-      "pullCount": 128900,
+      "pulls": "130.6K",
+      "pullCount": 130600,
       "tagCount": 7,
       "updatedAt": "2026-10-22T19:36:00Z",
       "updatedLabel": "1 month ago",
@@ -430,8 +430,8 @@
         "122b",
         "397b"
       ],
-      "pulls": "524.6K",
-      "pullCount": 524600,
+      "pulls": "535.3K",
+      "pullCount": 535300,
       "tagCount": 6,
       "updatedAt": "2026-10-20T13:50:00Z",
       "updatedLabel": "1 month ago",
@@ -474,8 +474,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "61.6K",
-      "pullCount": 61600,
+      "pulls": "62.2K",
+      "pullCount": 62200,
       "tagCount": 1,
       "updatedAt": "2026-10-19T16:00:00Z",
       "updatedLabel": "1 month ago",
@@ -493,8 +493,8 @@
       "sizes": [
         "30b"
       ],
-      "pulls": "190K",
-      "pullCount": 190000,
+      "pulls": "191.2K",
+      "pullCount": 191200,
       "tagCount": 9,
       "updatedAt": "2026-10-19T02:20:00Z",
       "updatedLabel": "1 month ago",
@@ -514,8 +514,8 @@
       "sizes": [
         "33b"
       ],
-      "pulls": "779.9K",
-      "pullCount": 779900,
+      "pulls": "783.6K",
+      "pullCount": 783600,
       "tagCount": 9,
       "updatedAt": "2026-10-18T21:14:00Z",
       "updatedLabel": "1 month ago",
@@ -533,8 +533,8 @@
         "decision",
         "27b"
       ],
-      "pulls": "60.9K",
-      "pullCount": 60900,
+      "pulls": "61.7K",
+      "pullCount": 61700,
       "tagCount": 6,
       "updatedAt": "2026-10-17T22:30:00Z",
       "updatedLabel": "1 month ago",
@@ -549,8 +549,8 @@
       "sizes": [
         "decision"
       ],
-      "pulls": "46.6K",
-      "pullCount": 46600,
+      "pulls": "47.7K",
+      "pullCount": 47700,
       "tagCount": 16,
       "updatedAt": "2026-10-17T22:28:00Z",
       "updatedLabel": "1 month ago",
@@ -588,8 +588,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "314.3K",
-      "pullCount": 314300,
+      "pulls": "316.8K",
+      "pullCount": 316800,
       "tagCount": 2,
       "updatedAt": "2026-10-17T10:00:00Z",
       "updatedLabel": "1 month ago",
@@ -607,8 +607,8 @@
       "sizes": [
         "30b"
       ],
-      "pulls": "947.6K",
-      "pullCount": 947600,
+      "pulls": "952.2K",
+      "pullCount": 952200,
       "tagCount": 11,
       "updatedAt": "2026-10-16T22:27:00Z",
       "updatedLabel": "1 month ago",
@@ -625,8 +625,8 @@
       "sizes": [
         "decision"
       ],
-      "pulls": "41.4K",
-      "pullCount": 41400,
+      "pulls": "42.2K",
+      "pullCount": 42200,
       "tagCount": 7,
       "updatedAt": "2026-10-16T16:16:00Z",
       "updatedLabel": "1 month ago",
@@ -648,8 +648,8 @@
         "9b",
         "27b"
       ],
-      "pulls": "240.5K",
-      "pullCount": 240500,
+      "pulls": "244.9K",
+      "pullCount": 244900,
       "tagCount": 9,
       "updatedAt": "2026-10-16T14:53:00Z",
       "updatedLabel": "1 month ago",
@@ -666,8 +666,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "83.6K",
-      "pullCount": 83600,
+      "pulls": "84.1K",
+      "pullCount": 84100,
       "tagCount": 1,
       "updatedAt": "2026-10-16T13:00:00Z",
       "updatedLabel": "1 month ago",
@@ -686,8 +686,8 @@
       "sizes": [
         "120b"
       ],
-      "pulls": "54K",
-      "pullCount": 54000,
+      "pulls": "55.1K",
+      "pullCount": 55100,
       "tagCount": 9,
       "updatedAt": "2026-10-15T17:36:00Z",
       "updatedLabel": "1 month ago",
@@ -705,8 +705,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "28.6K",
-      "pullCount": 28600,
+      "pulls": "29K",
+      "pullCount": 29000,
       "tagCount": 1,
       "updatedAt": "2026-10-15T09:00:00Z",
       "updatedLabel": "1 month ago",
@@ -725,8 +725,8 @@
         "8b",
         "24b"
       ],
-      "pulls": "397.7K",
-      "pullCount": 397700,
+      "pulls": "403K",
+      "pullCount": 403000,
       "tagCount": 10,
       "updatedAt": "2026-10-15T06:20:00Z",
       "updatedLabel": "1 month ago",
@@ -748,8 +748,8 @@
         "570m",
         "740m"
       ],
-      "pulls": "229K",
-      "pullCount": 229000,
+      "pulls": "233.3K",
+      "pullCount": 233300,
       "tagCount": 21,
       "updatedAt": "2026-10-15T05:40:00Z",
       "updatedLabel": "1 month ago",
@@ -805,8 +805,8 @@
         "0.8b",
         "4b"
       ],
-      "pulls": "198.1K",
-      "pullCount": 198100,
+      "pulls": "199.9K",
+      "pullCount": 199900,
       "tagCount": 13,
       "updatedAt": "2026-10-14T02:24:00Z",
       "updatedLabel": "1 month ago",
@@ -825,8 +825,8 @@
         "decision",
         "9b"
       ],
-      "pulls": "119.2K",
-      "pullCount": 119200,
+      "pulls": "120.2K",
+      "pullCount": 120200,
       "tagCount": 8,
       "updatedAt": "2026-10-14T02:23:00Z",
       "updatedLabel": "1 month ago",
@@ -844,8 +844,8 @@
         "decision",
         "9b"
       ],
-      "pulls": "108.5K",
-      "pullCount": 108500,
+      "pulls": "109.6K",
+      "pullCount": 109600,
       "tagCount": 5,
       "updatedAt": "2026-10-14T02:23:00Z",
       "updatedLabel": "1 month ago",
@@ -864,8 +864,8 @@
         "decision",
         "27b"
       ],
-      "pulls": "144.4K",
-      "pullCount": 144400,
+      "pulls": "146.6K",
+      "pullCount": 146600,
       "tagCount": 9,
       "updatedAt": "2026-10-14T02:23:00Z",
       "updatedLabel": "1 month ago",
@@ -890,8 +890,8 @@
         "35b",
         "122b"
       ],
-      "pulls": "28M",
-      "pullCount": 28000000,
+      "pulls": "28.1M",
+      "pullCount": 28100000,
       "tagCount": 72,
       "updatedAt": "2026-10-13T17:35:00Z",
       "updatedLabel": "1 month ago",
@@ -907,8 +907,8 @@
         "decision",
         "2b"
       ],
-      "pulls": "140.2K",
-      "pullCount": 140200,
+      "pulls": "140.9K",
+      "pullCount": 140900,
       "tagCount": 5,
       "updatedAt": "2026-10-13T02:56:00Z",
       "updatedLabel": "1 month ago",
@@ -927,8 +927,8 @@
         "decision",
         "9b"
       ],
-      "pulls": "42.6K",
-      "pullCount": 42600,
+      "pulls": "43.3K",
+      "pullCount": 43300,
       "tagCount": 8,
       "updatedAt": "2026-10-13T00:39:00Z",
       "updatedLabel": "1 month ago",
@@ -953,8 +953,8 @@
         "26b",
         "31b"
       ],
-      "pulls": "30.2M",
-      "pullCount": 30200000,
+      "pulls": "30.3M",
+      "pullCount": 30300000,
       "tagCount": 51,
       "updatedAt": "2026-10-12T22:18:00Z",
       "updatedLabel": "1 month ago",
@@ -974,8 +974,8 @@
         "20b",
         "120b"
       ],
-      "pulls": "16.1M",
-      "pullCount": 16100000,
+      "pulls": "16.2M",
+      "pullCount": 16200000,
       "tagCount": 5,
       "updatedAt": "2026-10-09T15:23:00Z",
       "updatedLabel": "1 month ago",
@@ -1015,8 +1015,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "40.9K",
-      "pullCount": 40900,
+      "pulls": "41.5K",
+      "pullCount": 41500,
       "tagCount": 1,
       "updatedAt": "2026-10-06T13:00:00Z",
       "updatedLabel": "1 month ago",
@@ -1034,8 +1034,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "13.5K",
-      "pullCount": 13500,
+      "pulls": "14K",
+      "pullCount": 14000,
       "tagCount": 1,
       "updatedAt": "2026-09-22T16:00:00Z",
       "updatedLabel": "2 months ago",
@@ -1053,8 +1053,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "14.4K",
-      "pullCount": 14400,
+      "pulls": "14.9K",
+      "pullCount": 14900,
       "tagCount": 1,
       "updatedAt": "2026-09-22T16:00:00Z",
       "updatedLabel": "2 months ago",
@@ -1070,8 +1070,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "169.4K",
-      "pullCount": 169400,
+      "pulls": "170.3K",
+      "pullCount": 170300,
       "tagCount": 7,
       "updatedAt": "2026-08-31T20:58:00Z",
       "updatedLabel": "3 months ago",
@@ -1090,8 +1090,8 @@
       "sizes": [
         "30b"
       ],
-      "pulls": "487.5K",
-      "pullCount": 487500,
+      "pulls": "490.6K",
+      "pullCount": 490600,
       "tagCount": 15,
       "updatedAt": "2026-08-28T19:09:00Z",
       "updatedLabel": "3 months ago",
@@ -1107,8 +1107,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "211.6K",
-      "pullCount": 211600,
+      "pulls": "212.5K",
+      "pullCount": 212500,
       "tagCount": 8,
       "updatedAt": "2026-08-28T18:53:00Z",
       "updatedLabel": "3 months ago",
@@ -1125,8 +1125,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "426.1K",
-      "pullCount": 426100,
+      "pulls": "428.4K",
+      "pullCount": 428400,
       "tagCount": 1,
       "updatedAt": "2026-08-28T15:00:00Z",
       "updatedLabel": "3 months ago",
@@ -1143,8 +1143,8 @@
         "8b",
         "30b"
       ],
-      "pulls": "350.6K",
-      "pullCount": 350600,
+      "pulls": "354K",
+      "pullCount": 354000,
       "tagCount": 49,
       "updatedAt": "2026-08-27T21:41:00Z",
       "updatedLabel": "3 months ago",
@@ -1162,8 +1162,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "250.1K",
-      "pullCount": 250100,
+      "pulls": "251.9K",
+      "pullCount": 251900,
       "tagCount": 1,
       "updatedAt": "2026-08-26T14:00:00Z",
       "updatedLabel": "3 months ago",
@@ -1180,8 +1180,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "538.1K",
-      "pullCount": 538100,
+      "pulls": "539.7K",
+      "pullCount": 539700,
       "tagCount": 2,
       "updatedAt": "2026-08-13T15:00:00Z",
       "updatedLabel": "3 months ago",
@@ -1199,8 +1199,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "130.2K",
-      "pullCount": 130199,
+      "pulls": "130.7K",
+      "pullCount": 130699,
       "tagCount": 1,
       "updatedAt": "2026-07-27T15:53:00Z",
       "updatedLabel": "4 months ago",
@@ -1216,8 +1216,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "56.3K",
-      "pullCount": 56300,
+      "pulls": "56.8K",
+      "pullCount": 56800,
       "tagCount": 7,
       "updatedAt": "2026-07-25T18:19:00Z",
       "updatedLabel": "4 months ago",
@@ -1236,8 +1236,8 @@
         "9b",
         "35b"
       ],
-      "pulls": "821.2K",
-      "pullCount": 821200,
+      "pulls": "825.1K",
+      "pullCount": 825100,
       "tagCount": 9,
       "updatedAt": "2026-06-27T20:45:00Z",
       "updatedLabel": "5 months ago",
@@ -1253,8 +1253,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "102.7K",
-      "pullCount": 102700,
+      "pulls": "103.3K",
+      "pullCount": 103300,
       "tagCount": 7,
       "updatedAt": "2026-06-18T01:39:00Z",
       "updatedLabel": "5 months ago",
@@ -1271,8 +1271,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "393.3K",
-      "pullCount": 393300,
+      "pulls": "393.8K",
+      "pullCount": 393800,
       "tagCount": 1,
       "updatedAt": "2026-06-16T17:39:00Z",
       "updatedLabel": "5 months ago",
@@ -1290,8 +1290,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "272.7K",
-      "pullCount": 272700,
+      "pulls": "273.3K",
+      "pullCount": 273300,
       "tagCount": 1,
       "updatedAt": "2026-06-13T00:26:00Z",
       "updatedLabel": "5 months ago",
@@ -1309,8 +1309,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "59.6K",
-      "pullCount": 59600,
+      "pulls": "60.1K",
+      "pullCount": 60100,
       "tagCount": 16,
       "updatedAt": "2026-06-10T21:07:00Z",
       "updatedLabel": "5 months ago",
@@ -1344,8 +1344,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "162.6K",
-      "pullCount": 162600,
+      "pulls": "163.2K",
+      "pullCount": 163200,
       "tagCount": 1,
       "updatedAt": "2026-06-04T00:00:00Z",
       "updatedLabel": "6 months ago",
@@ -1362,8 +1362,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "88.9K",
-      "pullCount": 88900,
+      "pulls": "89.6K",
+      "pullCount": 89600,
       "tagCount": 13,
       "updatedAt": "2026-06-02T08:02:00Z",
       "updatedLabel": "6 months ago",
@@ -1380,8 +1380,8 @@
       "sizes": [
         "1b"
       ],
-      "pulls": "115.9K",
-      "pullCount": 115900,
+      "pulls": "117K",
+      "pullCount": 117000,
       "tagCount": 13,
       "updatedAt": "2026-06-02T07:54:00Z",
       "updatedLabel": "6 months ago",
@@ -1399,8 +1399,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "552.6K",
-      "pullCount": 552600,
+      "pulls": "553.1K",
+      "pullCount": 553100,
       "tagCount": 1,
       "updatedAt": "2026-06-01T01:34:00Z",
       "updatedLabel": "6 months ago",
@@ -1419,8 +1419,8 @@
         "8b",
         "30b"
       ],
-      "pulls": "701.7K",
-      "pullCount": 701700,
+      "pulls": "705.3K",
+      "pullCount": 705300,
       "tagCount": 48,
       "updatedAt": "2026-05-19T21:58:00Z",
       "updatedLabel": "6 months ago",
@@ -1439,11 +1439,11 @@
       "sizes": [
         "128b"
       ],
-      "pulls": "451K",
-      "pullCount": 451000,
+      "pulls": "451.4K",
+      "pullCount": 451400,
       "tagCount": 5,
       "updatedAt": "2026-05-05T23:14:00Z",
-      "updatedLabel": "6 months ago",
+      "updatedLabel": "7 months ago",
       "officialUrl": "https://ollama.com/library/mistral-medium-3.5",
       "runCommand": "ollama run mistral-medium-3.5"
     },
@@ -1458,8 +1458,8 @@
         "cloud"
       ],
       "sizes": [],
-      "pulls": "527.4K",
-      "pullCount": 527400,
+      "pulls": "528.5K",
+      "pullCount": 528500,
       "tagCount": 1,
       "updatedAt": "2026-04-20T20:09:00Z",
       "updatedLabel": "7 months ago",
@@ -1477,8 +1477,8 @@
         "4b",
         "27b"
       ],
-      "pulls": "509.9K",
-      "pullCount": 509900,
+      "pulls": "510.9K",
+      "pullCount": 510900,
       "tagCount": 9,
       "updatedAt": "2026-04-16T00:08:00Z",
       "updatedLabel": "7 months ago",
@@ -1495,11 +1495,11 @@
       "sizes": [
         "4b"
       ],
-      "pulls": "248.9K",
-      "pullCount": 248900,
+      "pulls": "249.8K",
+      "pullCount": 249800,
       "tagCount": 5,
       "updatedAt": "2026-04-16T00:04:00Z",
-      "updatedLabel": "version of the MedGemma 4B model. vision 4b 248.9K Pulls 5 Tags Updated 7 months ago",
+      "updatedLabel": "version of the MedGemma 4B model. vision 4b 249.8K Pulls 5 Tags Updated 7 months ago",
       "officialUrl": "https://ollama.com/library/medgemma1.5",
       "runCommand": "ollama run medgemma1.5"
     },
@@ -1553,7 +1553,7 @@
       "pullCount": 2300000,
       "tagCount": 3,
       "updatedAt": "2026-02-04T07:46:00Z",
-      "updatedLabel": "9 months ago",
+      "updatedLabel": "10 months ago",
       "officialUrl": "https://ollama.com/library/qwen3-coder-next",
       "runCommand": "ollama run qwen3-coder-next"
     },
@@ -1606,8 +1606,8 @@
       "sizes": [
         "270m"
       ],
-      "pulls": "238K",
-      "pullCount": 238000,
+      "pulls": "238.8K",
+      "pullCount": 238800,
       "tagCount": 4,
       "updatedAt": "2025-12-18T07:03:00Z",
       "updatedLabel": "11 months ago",
@@ -1625,8 +1625,8 @@
       "sizes": [
         "32b"
       ],
-      "pulls": "330.1K",
-      "pullCount": 330100,
+      "pulls": "330.7K",
+      "pullCount": 330700,
       "tagCount": 10,
       "updatedAt": "2025-12-16T05:56:00Z",
       "updatedLabel": "11 months ago",
@@ -1645,8 +1645,8 @@
         "7b",
         "32b"
       ],
-      "pulls": "500.8K",
-      "pullCount": 500800,
+      "pulls": "501.5K",
+      "pullCount": 501500,
       "tagCount": 15,
       "updatedAt": "2025-12-16T05:55:00Z",
       "updatedLabel": "11 months ago",
@@ -1703,8 +1703,8 @@
       "sizes": [
         "123b"
       ],
-      "pulls": "393.8K",
-      "pullCount": 393800,
+      "pulls": "394.5K",
+      "pullCount": 394500,
       "tagCount": 5,
       "updatedAt": "2025-12-12T01:21:00Z",
       "updatedLabel": "11 months ago",
@@ -1737,8 +1737,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "547.5K",
-      "pullCount": 547500,
+      "pulls": "548.2K",
+      "pullCount": 548200,
       "tagCount": 5,
       "updatedAt": "2025-12-09T07:48:00Z",
       "updatedLabel": "11 months ago",
@@ -1756,8 +1756,8 @@
       "sizes": [
         "80b"
       ],
-      "pulls": "628.8K",
-      "pullCount": 628800,
+      "pulls": "629.5K",
+      "pullCount": 629500,
       "tagCount": 9,
       "updatedAt": "2025-12-05T04:37:00Z",
       "updatedLabel": "12 months ago",
@@ -1774,8 +1774,8 @@
       "sizes": [
         "3b"
       ],
-      "pulls": "727K",
-      "pullCount": 727000,
+      "pulls": "729.7K",
+      "pullCount": 729700,
       "tagCount": 3,
       "updatedAt": "2025-11-19T20:26:00Z",
       "updatedLabel": "1 year ago",
@@ -1790,8 +1790,8 @@
       "sizes": [
         "671b"
       ],
-      "pulls": "253K",
-      "pullCount": 253000,
+      "pulls": "253.6K",
+      "pullCount": 253600,
       "tagCount": 5,
       "updatedAt": "2025-11-19T18:22:00Z",
       "updatedLabel": "1 year ago",
@@ -1830,8 +1830,8 @@
         "20b",
         "120b"
       ],
-      "pulls": "187.4K",
-      "pullCount": 187400,
+      "pulls": "187.9K",
+      "pullCount": 187900,
       "tagCount": 3,
       "updatedAt": "2025-10-29T02:04:00Z",
       "updatedLabel": "1 year ago",
@@ -1856,8 +1856,8 @@
         "32b",
         "235b"
       ],
-      "pulls": "45.3M",
-      "pullCount": 45300000,
+      "pulls": "45.4M",
+      "pullCount": 45400000,
       "tagCount": 58,
       "updatedAt": "2025-10-10T20:18:00Z",
       "updatedLabel": "1 year ago",
@@ -1875,8 +1875,8 @@
       "sizes": [
         "671b"
       ],
-      "pulls": "768.2K",
-      "pullCount": 768200,
+      "pulls": "769K",
+      "pullCount": 769000,
       "tagCount": 7,
       "updatedAt": "2025-09-27T00:46:00Z",
       "updatedLabel": "1 year ago",
@@ -1914,8 +1914,8 @@
         "30b",
         "480b"
       ],
-      "pulls": "11.5M",
-      "pullCount": 11500000,
+      "pulls": "11.6M",
+      "pullCount": 11600000,
       "tagCount": 9,
       "updatedAt": "2025-09-23T19:14:00Z",
       "updatedLabel": "1 year ago",
@@ -2092,8 +2092,8 @@
         "14b",
         "32b"
       ],
-      "pulls": "24.5M",
-      "pullCount": 24500000,
+      "pulls": "24.6M",
+      "pullCount": 24600000,
       "tagCount": 199,
       "updatedAt": "2025-05-28T01:19:00Z",
       "updatedLabel": "1 year ago",
@@ -2148,8 +2148,8 @@
       "sizes": [
         "14b"
       ],
-      "pulls": "1.7M",
-      "pullCount": 1700000,
+      "pulls": "1.8M",
+      "pullCount": 1800000,
       "tagCount": 9,
       "updatedAt": "2025-05-01T05:32:00Z",
       "updatedLabel": "1 year ago",
@@ -2164,8 +2164,8 @@
       "sizes": [
         "3.8b"
       ],
-      "pulls": "341.2K",
-      "pullCount": 341200,
+      "pulls": "341.7K",
+      "pullCount": 341700,
       "tagCount": 5,
       "updatedAt": "2025-05-01T03:53:00Z",
       "updatedLabel": "1 year ago",
@@ -2276,8 +2276,8 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "810.6K",
-      "pullCount": 810600,
+      "pulls": "811K",
+      "pullCount": 811000,
       "tagCount": 13,
       "updatedAt": "2025-03-19T17:04:00Z",
       "updatedLabel": "1 year ago",
@@ -2312,8 +2312,8 @@
       "sizes": [
         "111b"
       ],
-      "pulls": "259.4K",
-      "pullCount": 259399,
+      "pulls": "260K",
+      "pullCount": 260000,
       "tagCount": 5,
       "updatedAt": "2025-03-13T12:39:00Z",
       "updatedLabel": "1 year ago",
@@ -2330,8 +2330,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "222.4K",
-      "pullCount": 222400,
+      "pulls": "222.6K",
+      "pullCount": 222600,
       "tagCount": 5,
       "updatedAt": "2025-02-28T21:28:00Z",
       "updatedLabel": "1 year ago",
@@ -2386,8 +2386,8 @@
         "2b",
         "8b"
       ],
-      "pulls": "494.8K",
-      "pullCount": 494800,
+      "pulls": "495.4K",
+      "pullCount": 495400,
       "tagCount": 9,
       "updatedAt": "2025-02-26T05:48:00Z",
       "updatedLabel": "1 year ago",
@@ -2403,8 +2403,8 @@
         "70b",
         "671b"
       ],
-      "pulls": "446.1K",
-      "pullCount": 446100,
+      "pulls": "446.3K",
+      "pullCount": 446300,
       "tagCount": 9,
       "updatedAt": "2025-02-21T15:28:00Z",
       "updatedLabel": "1 year ago",
@@ -2494,8 +2494,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "367.3K",
-      "pullCount": 367300,
+      "pulls": "367.9K",
+      "pullCount": 367900,
       "tagCount": 5,
       "updatedAt": "2025-01-16T22:27:00Z",
       "updatedLabel": "1 year ago",
@@ -2575,8 +2575,8 @@
       "sizes": [
         "3b"
       ],
-      "pulls": "286.9K",
-      "pullCount": 286900,
+      "pulls": "287.5K",
+      "pullCount": 287500,
       "tagCount": 5,
       "updatedAt": "2024-12-30T21:33:00Z",
       "updatedLabel": "1 year ago",
@@ -2592,8 +2592,8 @@
         "8b",
         "70b"
       ],
-      "pulls": "439.4K",
-      "pullCount": 439400,
+      "pulls": "439.9K",
+      "pullCount": 439900,
       "tagCount": 9,
       "updatedAt": "2024-12-21T03:58:00Z",
       "updatedLabel": "1 year ago",
@@ -2644,8 +2644,8 @@
       "sizes": [
         "8x7b"
       ],
-      "pulls": "625.7K",
-      "pullCount": 625700,
+      "pulls": "626.1K",
+      "pullCount": 626100,
       "tagCount": 18,
       "updatedAt": "2024-12-20T01:05:00Z",
       "updatedLabel": "1 year ago",
@@ -2663,8 +2663,8 @@
         "30m",
         "278m"
       ],
-      "pulls": "453.7K",
-      "pullCount": 453700,
+      "pulls": "455K",
+      "pullCount": 455000,
       "tagCount": 6,
       "updatedAt": "2024-12-18T04:11:00Z",
       "updatedLabel": "1 year ago",
@@ -2721,8 +2721,8 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "636.1K",
-      "pullCount": 636100,
+      "pulls": "637.4K",
+      "pullCount": 637400,
       "tagCount": 13,
       "updatedAt": "2024-12-10T08:03:00Z",
       "updatedLabel": "1 year ago",
@@ -2757,8 +2757,8 @@
       "sizes": [
         "568m"
       ],
-      "pulls": "519.5K",
-      "pullCount": 519500,
+      "pulls": "520.6K",
+      "pullCount": 520600,
       "tagCount": 3,
       "updatedAt": "2024-12-04T23:57:00Z",
       "updatedLabel": "1 year ago",
@@ -2773,8 +2773,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "237.4K",
-      "pullCount": 237400,
+      "pulls": "237.9K",
+      "pullCount": 237900,
       "tagCount": 5,
       "updatedAt": "2024-12-04T08:14:00Z",
       "updatedLabel": "1 year ago",
@@ -2791,8 +2791,8 @@
         "8b",
         "20b"
       ],
-      "pulls": "451.9K",
-      "pullCount": 451900,
+      "pulls": "452.3K",
+      "pullCount": 452300,
       "tagCount": 13,
       "updatedAt": "2024-12-04T08:10:00Z",
       "updatedLabel": "1 year ago",
@@ -2811,8 +2811,8 @@
         "70b",
         "405b"
       ],
-      "pulls": "121.5M",
-      "pullCount": 121500000,
+      "pulls": "121.6M",
+      "pullCount": 121600000,
       "tagCount": 93,
       "updatedAt": "2024-11-30T22:34:00Z",
       "updatedLabel": "2 years ago",
@@ -2846,8 +2846,8 @@
         "2b",
         "8b"
       ],
-      "pulls": "364.7K",
-      "pullCount": 364700,
+      "pulls": "365K",
+      "pullCount": 365000,
       "tagCount": 10,
       "updatedAt": "2024-11-19T23:33:00Z",
       "updatedLabel": "2 years ago",
@@ -2901,8 +2901,8 @@
         "1.5b",
         "8b"
       ],
-      "pulls": "713.3K",
-      "pullCount": 713300,
+      "pulls": "714.3K",
+      "pullCount": 714300,
       "tagCount": 9,
       "updatedAt": "2024-11-18T07:31:00Z",
       "updatedLabel": "2 years ago",
@@ -2937,8 +2937,8 @@
       "sizes": [
         "72b"
       ],
-      "pulls": "626.6K",
-      "pullCount": 626600,
+      "pulls": "627K",
+      "pullCount": 627000,
       "tagCount": 17,
       "updatedAt": "2024-11-15T23:37:00Z",
       "updatedLabel": "2 years ago",
@@ -2994,8 +2994,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "663.3K",
-      "pullCount": 663300,
+      "pulls": "663.8K",
+      "pullCount": 663800,
       "tagCount": 17,
       "updatedAt": "2024-10-16T23:10:00Z",
       "updatedLabel": "2 years ago",
@@ -3072,8 +3072,8 @@
         "32b",
         "72b"
       ],
-      "pulls": "47.9M",
-      "pullCount": 47900000,
+      "pulls": "48.1M",
+      "pullCount": 48100000,
       "tagCount": 133,
       "updatedAt": "2024-09-19T16:42:00Z",
       "updatedLabel": "2 years ago",
@@ -3088,8 +3088,8 @@
       "sizes": [
         "22b"
       ],
-      "pulls": "595.1K",
-      "pullCount": 595100,
+      "pulls": "595.5K",
+      "pullCount": 595500,
       "tagCount": 18,
       "updatedAt": "2024-09-18T22:27:00Z",
       "updatedLabel": "2 years ago",
@@ -3106,8 +3106,8 @@
       "sizes": [
         "4b"
       ],
-      "pulls": "757.2K",
-      "pullCount": 757200,
+      "pulls": "757.7K",
+      "pullCount": 757700,
       "tagCount": 17,
       "updatedAt": "2024-09-18T20:21:00Z",
       "updatedLabel": "2 years ago",
@@ -3122,8 +3122,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "567.7K",
-      "pullCount": 567700,
+      "pulls": "568.2K",
+      "pullCount": 568200,
       "tagCount": 17,
       "updatedAt": "2024-09-18T18:29:00Z",
       "updatedLabel": "2 years ago",
@@ -3138,8 +3138,8 @@
       "sizes": [
         "236b"
       ],
-      "pulls": "322.3K",
-      "pullCount": 322300,
+      "pulls": "322.8K",
+      "pullCount": 322800,
       "tagCount": 7,
       "updatedAt": "2024-09-11T19:31:00Z",
       "updatedLabel": "2 years ago",
@@ -3155,8 +3155,8 @@
         "0.5b",
         "1.5b"
       ],
-      "pulls": "995.8K",
-      "pullCount": 995800,
+      "pulls": "996.4K",
+      "pullCount": 996400,
       "tagCount": 33,
       "updatedAt": "2024-09-11T19:13:00Z",
       "updatedLabel": "2 years ago",
@@ -3209,8 +3209,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "649.7K",
-      "pullCount": 649700,
+      "pulls": "650K",
+      "pullCount": 650000,
       "tagCount": 17,
       "updatedAt": "2024-09-09T05:16:00Z",
       "updatedLabel": "2 years ago",
@@ -3313,8 +3313,8 @@
       "sizes": [
         "104b"
       ],
-      "pulls": "858.6K",
-      "pullCount": 858600,
+      "pulls": "859.4K",
+      "pullCount": 859400,
       "tagCount": 21,
       "updatedAt": "2024-08-31T07:16:00Z",
       "updatedLabel": "2 years ago",
@@ -3422,8 +3422,8 @@
       "sizes": [
         "278m"
       ],
-      "pulls": "979.8K",
-      "pullCount": 979800,
+      "pulls": "980.5K",
+      "pullCount": 980500,
       "tagCount": 3,
       "updatedAt": "2024-08-07T00:05:00Z",
       "updatedLabel": "2 years ago",
@@ -3440,8 +3440,8 @@
       "sizes": [
         "335m"
       ],
-      "pulls": "317.1K",
-      "pullCount": 317100,
+      "pulls": "317.6K",
+      "pullCount": 317600,
       "tagCount": 3,
       "updatedAt": "2024-08-07T00:04:00Z",
       "updatedLabel": "2 years ago",
@@ -3510,8 +3510,8 @@
       "sizes": [
         "3.8b"
       ],
-      "pulls": "603.1K",
-      "pullCount": 603100,
+      "pulls": "603.7K",
+      "pullCount": 603700,
       "tagCount": 17,
       "updatedAt": "2024-07-22T23:54:00Z",
       "updatedLabel": "2 years ago",
@@ -3564,8 +3564,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "558.9K",
-      "pullCount": 558900,
+      "pulls": "559.2K",
+      "pullCount": 559200,
       "tagCount": 17,
       "updatedAt": "2024-07-18T16:39:00Z",
       "updatedLabel": "2 years ago",
@@ -3580,8 +3580,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "597.3K",
-      "pullCount": 597300,
+      "pulls": "598K",
+      "pullCount": 598000,
       "tagCount": 17,
       "updatedAt": "2024-07-16T17:04:00Z",
       "updatedLabel": "2 years ago",
@@ -3596,8 +3596,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "728.4K",
-      "pullCount": 728400,
+      "pulls": "728.9K",
+      "pullCount": 728900,
       "tagCount": 17,
       "updatedAt": "2024-07-09T01:33:00Z",
       "updatedLabel": "2 years ago",
@@ -3695,8 +3695,8 @@
       "sizes": [
         "11b"
       ],
-      "pulls": "574.3K",
-      "pullCount": 574300,
+      "pulls": "574.7K",
+      "pullCount": 574700,
       "tagCount": 17,
       "updatedAt": "2024-05-14T01:46:00Z",
       "updatedLabel": "2 years ago",
@@ -3855,8 +3855,8 @@
       "sizes": [
         "335m"
       ],
-      "pulls": "17.5M",
-      "pullCount": 17500000,
+      "pulls": "17.6M",
+      "pullCount": 17600000,
       "tagCount": 4,
       "updatedAt": "2024-05-06T23:36:00Z",
       "updatedLabel": "2 years ago",
@@ -3933,8 +3933,8 @@
       "sizes": [
         "132b"
       ],
-      "pulls": "396.3K",
-      "pullCount": 396300,
+      "pulls": "396.8K",
+      "pullCount": 396800,
       "tagCount": 7,
       "updatedAt": "2024-04-16T04:18:00Z",
       "updatedLabel": "2 years ago",
@@ -4065,8 +4065,8 @@
         "embedding"
       ],
       "sizes": [],
-      "pulls": "99.8M",
-      "pullCount": 99800000,
+      "pulls": "99.9M",
+      "pullCount": 99900000,
       "tagCount": 3,
       "updatedAt": "2024-02-21T17:26:00Z",
       "updatedLabel": "2 years ago",
@@ -4118,8 +4118,8 @@
       "sizes": [
         "1.1b"
       ],
-      "pulls": "767.4K",
-      "pullCount": 767400,
+      "pulls": "767.8K",
+      "pullCount": 767800,
       "tagCount": 18,
       "updatedAt": "2024-01-30T09:39:00Z",
       "updatedLabel": "2 years ago",
@@ -4134,8 +4134,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "562.9K",
-      "pullCount": 562900,
+      "pulls": "563.3K",
+      "pullCount": 563300,
       "tagCount": 17,
       "updatedAt": "2024-01-29T23:52:00Z",
       "updatedLabel": "2 years ago",
@@ -4150,8 +4150,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "951.3K",
-      "pullCount": 951300,
+      "pulls": "951.9K",
+      "pullCount": 951900,
       "tagCount": 32,
       "updatedAt": "2024-01-17T19:53:00Z",
       "updatedLabel": "2 years ago",
@@ -4166,8 +4166,8 @@
       "sizes": [
         "120b"
       ],
-      "pulls": "604.1K",
-      "pullCount": 604100,
+      "pulls": "604.5K",
+      "pullCount": 604500,
       "tagCount": 19,
       "updatedAt": "2024-01-11T01:25:00Z",
       "updatedLabel": "2 years ago",
@@ -4196,8 +4196,8 @@
       "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "972.8K",
-      "pullCount": 972800,
+      "pulls": "973.5K",
+      "pullCount": 973500,
       "tagCount": 33,
       "updatedAt": "2024-01-09T03:30:00Z",
       "updatedLabel": "2 years ago",
@@ -4277,8 +4277,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "577.9K",
-      "pullCount": 577900,
+      "pulls": "578.3K",
+      "pullCount": 578300,
       "tagCount": 18,
       "updatedAt": "2023-12-29T22:06:00Z",
       "updatedLabel": "2 years ago",
@@ -4307,8 +4307,8 @@
       "sizes": [
         "8x7b"
       ],
-      "pulls": "573.8K",
-      "pullCount": 573800,
+      "pulls": "574.2K",
+      "pullCount": 574200,
       "tagCount": 18,
       "updatedAt": "2023-12-29T03:35:00Z",
       "updatedLabel": "2 years ago",
@@ -4323,8 +4323,8 @@
       "sizes": [
         "34b"
       ],
-      "pulls": "1M",
-      "pullCount": 1000000,
+      "pulls": "1.1M",
+      "pullCount": 1100000,
       "tagCount": 49,
       "updatedAt": "2023-12-28T02:53:00Z",
       "updatedLabel": "2 years ago",
@@ -4375,8 +4375,8 @@
       "sizes": [
         "3b"
       ],
-      "pulls": "576.6K",
-      "pullCount": 576600,
+      "pulls": "577.3K",
+      "pullCount": 577300,
       "tagCount": 17,
       "updatedAt": "2023-12-27T20:51:00Z",
       "updatedLabel": "2 years ago",
@@ -4391,8 +4391,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "604.3K",
-      "pullCount": 604300,
+      "pulls": "604.7K",
+      "pullCount": 604700,
       "tagCount": 18,
       "updatedAt": "2023-12-27T20:51:00Z",
       "updatedLabel": "2 years ago",
@@ -4475,8 +4475,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "937.9K",
-      "pullCount": 937900,
+      "pulls": "938.7K",
+      "pullCount": 938700,
       "tagCount": 17,
       "updatedAt": "2023-12-13T19:04:00Z",
       "updatedLabel": "2 years ago",
@@ -4508,8 +4508,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "591.9K",
-      "pullCount": 591900,
+      "pulls": "592.3K",
+      "pullCount": 592300,
       "tagCount": 18,
       "updatedAt": "2023-12-05T23:59:00Z",
       "updatedLabel": "2 years ago",
@@ -4525,8 +4525,8 @@
         "7b",
         "70b"
       ],
-      "pulls": "950.5K",
-      "pullCount": 950500,
+      "pulls": "951.2K",
+      "pullCount": 951200,
       "tagCount": 22,
       "updatedAt": "2023-12-05T18:31:00Z",
       "updatedLabel": "2 years ago",
@@ -4558,8 +4558,8 @@
       "sizes": [
         "40b"
       ],
-      "pulls": "361.2K",
-      "pullCount": 361200,
+      "pulls": "361.9K",
+      "pullCount": 361900,
       "tagCount": 7,
       "updatedAt": "2023-11-19T13:58:00Z",
       "updatedLabel": "3 years ago",
@@ -4572,8 +4572,8 @@
       "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "522.8K",
-      "pullCount": 522799,
+      "pulls": "523.5K",
+      "pullCount": 523500,
       "tagCount": 16,
       "updatedAt": "2023-11-17T21:54:00Z",
       "updatedLabel": "3 years ago",
@@ -4622,8 +4622,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "958.3K",
-      "pullCount": 958300,
+      "pulls": "958.8K",
+      "pullCount": 958800,
       "tagCount": 33,
       "updatedAt": "2023-11-04T04:20:00Z",
       "updatedLabel": "3 years ago",
@@ -4638,8 +4638,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "557.5K",
-      "pullCount": 557500,
+      "pulls": "557.9K",
+      "pullCount": 557900,
       "tagCount": 17,
       "updatedAt": "2023-11-02T22:27:00Z",
       "updatedLabel": "3 years ago",
@@ -4703,8 +4703,8 @@
       "sizes": [
         "34b"
       ],
-      "pulls": "535.7K",
-      "pullCount": 535700,
+      "pulls": "536.1K",
+      "pullCount": 536100,
       "tagCount": 16,
       "updatedAt": "2023-10-29T10:48:00Z",
       "updatedLabel": "3 years ago",
@@ -4719,8 +4719,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "543.2K",
-      "pullCount": 543200,
+      "pulls": "543.6K",
+      "pullCount": 543600,
       "tagCount": 17,
       "updatedAt": "2023-10-29T07:52:00Z",
       "updatedLabel": "3 years ago",
@@ -4735,8 +4735,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "632.4K",
-      "pullCount": 632400,
+      "pulls": "632.8K",
+      "pullCount": 632800,
       "tagCount": 19,
       "updatedAt": "2023-10-29T06:38:00Z",
       "updatedLabel": "3 years ago",
@@ -4751,8 +4751,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "763K",
-      "pullCount": 763000,
+      "pulls": "763.4K",
+      "pullCount": 763400,
       "tagCount": 17,
       "updatedAt": "2023-10-29T06:00:00Z",
       "updatedLabel": "3 years ago",
@@ -4820,8 +4820,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "550.8K",
-      "pullCount": 550800,
+      "pulls": "551.2K",
+      "pullCount": 551200,
       "tagCount": 17,
       "updatedAt": "2023-10-28T19:41:00Z",
       "updatedLabel": "3 years ago",
@@ -4872,8 +4872,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "684.4K",
-      "pullCount": 684400,
+      "pulls": "684.8K",
+      "pullCount": 684800,
       "tagCount": 18,
       "updatedAt": "2023-10-28T15:29:00Z",
       "updatedLabel": "3 years ago",
